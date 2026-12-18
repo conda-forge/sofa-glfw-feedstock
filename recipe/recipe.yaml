@@ -1,6 +1,6 @@
 context:
   name: sofa-glfw
-  version: "25.12.00"
+  version: "26.06.00"
   major_minor: ${{ (version | split('.'))[:2] | join('.') }}
 
 package:
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/sofa-framework/SofaGLFW/archive/refs/tags/release-v${{ major_minor }}.tar.gz
-  sha256: 7f086b9053f28e734c8b776171de5d3663c146c9f9f34a6f27def2a111fc7923
+  sha256: ab68b490540c4d680ef44eda675a5b7a2c40eb182a4bd47905eb8fa76a6c5d4f
 
 build:
-  number: 3
+  number: 0
 
 requirements:
   build:
